@@ -1,4 +1,12 @@
 @import "./styles/spectate.css";
 
+/* Match caption width to the photo (img is 80% wide, max 700px) and add a gap */
+.image .image-caption-text {
+  width: 80%;
+  max-width: 700px;
+  padding: 0;
+  margin: 10px auto 0;
+}
+
 /* Uncomment the following line before publishing a News story */
 /* @import "./styles/news-ellipsis.css"; */
